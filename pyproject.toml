@@ -1,0 +1,16 @@
+[project]
+name = "vishnu-countries"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.8",
+    "loguru>=0.7.3",
+    "nbformat>=5.10.4",
+    "polars>=1.37.1",
+    "pycountry>=24.6.1",
+    "requests>=2.32.5",
+    "rich>=14.2.0",
+]

@@ -1,0 +1,1 @@
+The initial CSV was extracted with Publish or Perish 8 which I ran with Wine on Linux lol.
